@@ -1,0 +1,501 @@
+movieId,title,genres,popularity,vote_average,budget_million,revenue_million
+1,The Dark Knight (2018),Animation|Documentary|Romance,54.93,7.5,129,1032
+2,Inception (2008),Horror,29.49,8.3,91,807
+3,Interstellar (1994),Adventure,88.54,6.2,92,235
+4,The Matrix (2022),Romance,17.84,4.0,63,2723
+5,Pulp Fiction (1987),Thriller|Action|Mystery,53.86,8.7,29,561
+6,Forrest Gump (2000),Thriller|Documentary,72.23,6.1,210,1326
+7,The Shawshank Redemption (2018),Romance|Documentary,33.56,6.7,12,38
+8,The Godfather (1998),Fantasy|Thriller,66.18,4.0,333,1160
+9,Fight Club (2002),Romance|Thriller|Action,84.64,6.7,297,421
+10,Goodfellas (1990),Western,27.13,9.4,130,1243
+11,Schindler List (1990),Romance,92.55,5.5,293,348
+12,Jurassic Park (2003),Mystery,59.82,6.2,173,1832
+13,Titanic (2015),Romance|Animation,36.93,7.8,208,1570
+14,Avatar (2019),Drama|Romance|Animation,48.78,8.5,24,2796
+15,The Avengers (2003),Comedy|Drama,38.1,6.3,99,1919
+16,Iron Man (1982),Fantasy,75.26,5.7,139,2321
+17,Thor (2001),Adventure,81.67,9.2,314,1902
+18,Captain America (1981),Adventure,84.96,7.7,174,2356
+19,Black Panther (2003),Thriller|Comedy,98.72,4.7,29,1398
+20,Spider-Man (2023),Animation,81.22,4.4,143,2781
+21,Doctor Strange (2009),Action|Western|Comedy,64.12,6.7,316,1825
+22,Guardians of the Galaxy (2017),Horror,40.53,5.2,42,2492
+23,The Lion King (1981),Drama,59.01,5.4,299,1229
+24,Toy Story (2000),Adventure|Mystery|Crime,13.7,8.8,208,405
+25,Finding Nemo (2012),Sci-Fi,77.03,4.5,330,1722
+26,WALL-E (1991),Fantasy|Comedy,50.14,7.9,192,1221
+27,Up (2001),Adventure|Drama|Thriller,11.8,5.5,160,115
+28,Ratatouille (2023),Romance|Action|Sci-Fi,15.63,8.2,64,1677
+29,Frozen (2004),Western|Horror|Thriller,44.87,8.0,243,65
+30,Moana (2006),Fantasy,62.51,4.0,258,1300
+31,Coco (2021),Sci-Fi,51.78,6.8,152,825
+32,Soul (2007),Animation|Drama,65.73,4.8,215,2287
+33,Die Hard (1995),Action|Adventure,53.23,8.8,322,2350
+34,Mission Impossible (1994),Crime|Thriller,69.55,8.8,166,1416
+35,John Wick (2023),Sci-Fi|Thriller|Action,29.72,6.3,31,969
+36,Mad Max Fury Road (1982),Fantasy,20.16,6.4,232,369
+37,Arrival (2016),Horror|Animation,63.68,5.7,282,233
+38,Gravity (1986),Romance|Western|Mystery,53.62,7.9,29,2243
+39,The Martian (2000),Thriller|Western|Mystery,12.42,6.0,195,907
+40,Blade Runner 2049 (1988),Comedy,44.24,5.5,334,921
+41,Dune (2018),Thriller|Western,19.55,6.4,256,689
+42,The Prestige (1997),Sci-Fi,57.82,4.5,281,177
+43,Memento (1983),Adventure|Animation,45.62,8.1,304,2265
+44,Shutter Island (2004),Sci-Fi|Drama|Thriller,65.18,4.1,321,1035
+45,Black Swan (1993),Documentary,82.5,7.5,323,1470
+46,A Beautiful Mind (1988),Sci-Fi|Action,36.97,5.0,346,630
+47,The Truman Show (2005),Drama|Documentary,96.59,5.3,294,164
+48,Parasite (1981),Sci-Fi,58.21,7.5,87,2101
+49,Spirited Away (1999),Thriller|Adventure,65.65,9.5,149,2266
+50,Your Name (2007),Thriller,71.26,8.3,249,824
+51,Knives Out (1986),Adventure|Mystery,70.01,5.2,321,2433
+52,Get Out (2023),Thriller,55.99,5.0,283,56
+53,Hereditary (1987),Adventure|Documentary|Comedy,48.59,8.8,198,118
+54,A Quiet Place (2014),Crime|Mystery,14.84,6.4,44,798
+55,Conjuring (1993),Thriller|Crime|Western,11.99,4.8,28,780
+56,Scream (1996),Comedy,42.22,8.7,17,1439
+57,Halloween (2015),Thriller|Western,40.03,8.5,127,1894
+58,The Godfather Part II (2019),Sci-Fi,44.89,9.4,168,708
+59,Casablanca (1983),Romance,22.45,9.0,244,1104
+60,12 Angry Men (1981),Sci-Fi,76.44,8.7,76,22
+61,Apocalypse Now (1985),Crime|Horror,87.13,4.3,231,1501
+62,Saving Private Ryan (2021),Thriller,94.48,4.6,204,843
+63,Dunkirk (1983),Drama,54.31,7.1,248,1761
+64,1917 (2008),Animation,73.08,6.9,302,1117
+65,Hacksaw Ridge (1997),Fantasy|Romance,87.0,6.5,214,192
+66,The Revenant (2005),Horror|Sci-Fi|Thriller,47.65,6.2,215,1019
+67,No Country for Old Men (2023),Sci-Fi|Documentary|Romance,37.85,6.4,158,1127
+68,Whiplash (2013),Comedy,94.31,7.1,69,396
+69,Birdman (1989),Documentary|Romance,56.41,4.0,85,2688
+70,The Grand Budapest Hotel (2015),Horror|Romance|Animation,54.75,5.4,267,1019
+71,Moonlight (1993),Comedy|Western,26.06,6.9,69,567
+72,Spotlight (2010),Action,19.73,8.0,99,231
+73,La La Land (1994),Sci-Fi|Thriller|Comedy,85.79,5.0,347,874
+74,The Wolf of Wall Street (1987),Animation|Western|Drama,65.27,7.0,216,2622
+75,Django Unchained (1993),Fantasy|Crime|Western,39.32,7.9,161,240
+76,Inglourious Basterds (2002),Animation,27.26,6.4,94,90
+77,Once Upon a Time in Hollywood (2019),Western,59.99,4.1,174,2280
+78,Reservoir Dogs (2000),Western,62.55,6.5,165,457
+79,Kill Bill (1995),Crime|Sci-Fi|Documentary,28.63,5.6,115,2281
+80,Moulin Rouge (1997),Comedy,86.63,9.1,220,354
+81,The Wizard of Oz (2003),Thriller,17.58,4.7,31,1005
+82,Mary Poppins (2005),Mystery|Drama,42.05,7.6,11,1357
+83,Bambi (2004),Documentary|Crime,71.23,4.3,343,439
+84,Snow White (2020),Drama,34.67,6.5,130,1399
+85,Sleeping Beauty (2008),Documentary,84.49,7.0,105,345
+86,Cinderella (1994),Documentary|Romance,76.59,5.6,27,2712
+87,The Little Mermaid (1980),Romance|Action|Sci-Fi,81.01,6.5,227,657
+88,Mulan (2004),Documentary,20.72,4.9,2,2178
+89,Tangled (1986),Action|Western,22.65,5.7,101,2189
+90,Wreck It Ralph (1988),Fantasy|Crime|Comedy,35.78,7.4,21,2463
+91,Big Hero 6 (2003),Documentary|Drama|Adventure,56.63,5.7,58,1117
+92,Zootopia (1980),Thriller|Fantasy|Western,77.32,8.9,180,626
+93,Inside Out (2023),Horror,85.29,7.5,341,284
+94,Finding Dory (1987),Sci-Fi,73.39,6.4,349,1980
+95,Incredibles 2 (2003),Crime|Romance,93.57,4.2,20,1679
+96,Minions (1990),Sci-Fi,76.49,6.7,255,223
+97,Despicable Me (1996),Fantasy|Animation,37.56,8.2,317,744
+98,Shrek (1987),Horror|Romance|Comedy,33.86,5.5,38,463
+99,Shrek 2 (2014),Crime|Sci-Fi,72.66,8.4,148,1569
+100,Kung Fu Panda (2014),Western|Animation,27.36,5.4,25,1706
+101,Madagascar (2012),Western,18.34,8.5,121,1164
+102,How to Train Your Dragon (1984),Crime|Mystery,57.9,4.5,26,2405
+103,Alien (2021),Crime|Action,83.95,8.8,169,1737
+104,Aliens (2018),Fantasy,19.12,6.7,323,1047
+105,Prometheus (2020),Horror|Action|Documentary,81.27,5.6,225,665
+106,Terminator (2007),Comedy|Adventure,83.04,5.5,1,1357
+107,Terminator 2 (1986),Animation,53.4,6.4,307,1015
+108,RoboCop (1988),Action|Romance|Animation,15.16,9.5,261,2133
+109,Total Recall (1987),Horror|Sci-Fi|Comedy,25.71,5.2,13,2669
+110,Starship Troopers (1991),Fantasy|Thriller,73.67,4.6,48,1055
+111,Point Break (2013),Crime|Mystery|Fantasy,74.06,7.2,313,1765
+112,Enemy of the State (2012),Western,90.85,6.7,291,2288
+113,A Few Good Men (2002),Documentary|Drama,62.44,6.9,332,1914
+114,Philadelphia (2003),Western,21.17,7.7,94,363
+115,Erin Brockovich (2016),Thriller|Mystery,20.93,5.5,261,1413
+116,The Lincoln Lawyer (2014),Documentary,74.9,9.0,278,668
+117,Just Mercy (2023),Action,26.54,6.4,205,1881
+118,Selma (2019),Mystery|Comedy|Animation,39.55,4.7,185,1395
+119,Malcolm X (2001),Crime|Western,53.85,8.1,175,99
+120,Ray (2006),Thriller,12.23,7.5,309,2095
+121,Walk the Line (2014),Action,32.39,5.7,69,422
+122,Elvis (1980),Western|Comedy,46.71,7.4,104,1504
+123,Rocketman (2014),Documentary|Western,35.17,5.2,246,62
+124,Ford v Ferrari (2016),Thriller|Drama|Romance,22.27,6.4,161,1133
+125,Rush (1993),Horror,75.52,8.9,200,1703
+126,Rocky (1982),Sci-Fi,83.18,4.7,216,598
+127,Rocky II (1980),Documentary|Horror,33.17,6.1,212,392
+128,Rocky III (1984),Animation|Fantasy,79.7,8.5,16,1076
+129,Rocky IV (2005),Animation|Romance,44.7,9.3,332,2651
+130,Creed (1993),Comedy|Crime|Documentary,55.6,6.5,205,1313
+131,Creed II (2018),Thriller|Crime|Documentary,87.04,6.8,39,2030
+132,Creed III (2006),Horror|Romance|Comedy,77.5,7.1,89,2385
+133,Raging Bull (1988),Action|Comedy|Documentary,82.46,9.1,256,810
+134,Million Dollar Baby (1994),Sci-Fi,22.32,8.7,254,1406
+135,The Fighter (1994),Horror|Romance|Documentary,16.27,4.9,216,1160
+136,Space Jam (2005),Horror,90.41,6.4,303,1532
+137,Field of Dreams (2021),Horror|Fantasy,44.91,6.6,172,1386
+138,A League of Their Own (1992),Documentary|Adventure,35.91,8.3,137,881
+139,Major League (2011),Romance|Horror,75.22,7.3,178,1600
+140,The Sandlot (2018),Animation|Horror,85.28,7.6,77,2683
+141,42 (2011),Mystery,87.62,9.5,188,254
+142,Batman Begins (1983),Crime|Thriller,38.44,4.4,15,2068
+143,The Dark Knight Rises (2009),Western|Horror|Crime,86.7,5.2,292,2576
+144,Batman v Superman (2016),Western|Action,13.68,6.2,319,1169
+145,Wonder Woman (2002),Adventure|Western,14.47,5.9,325,1232
+146,Aquaman (2018),Mystery,66.12,4.1,214,2424
+147,Shazam (1994),Action|Western,15.68,4.5,208,166
+148,Joker (2022),Comedy,39.21,7.7,169,1574
+149,Man of Steel (2008),Animation|Adventure|Horror,70.55,8.8,330,617
+150,Spider-Man Homecoming (2015),Fantasy|Horror,40.35,6.8,280,2660
+151,Spider-Man Far From Home (1992),Fantasy|Action,26.16,7.0,305,1626
+152,Spider-Man No Way Home (2011),Fantasy,35.32,5.4,146,503
+153,Into the Spider-Verse (1986),Romance|Action|Animation,51.18,8.2,263,913
+154,Across the Spider-Verse (2001),Western,52.78,8.1,4,2127
+155,Venom (2007),Romance,80.47,7.2,90,585
+156,Logan (1981),Adventure,77.51,5.2,60,1959
+157,Deadpool (2021),Documentary,51.11,4.5,311,2736
+158,Deadpool 2 (1985),Action|Comedy|Thriller,86.11,4.4,16,396
+159,X-Men (2007),Crime,20.28,7.3,227,1632
+160,X-Men First Class (2007),Fantasy,32.98,8.5,29,1881
+161,Black Widow (2023),Documentary|Crime,84.52,8.7,151,402
+162,Shang-Chi (2023),Documentary|Drama,44.02,6.5,245,975
+163,Eternals (1999),Mystery|Sci-Fi,98.31,8.3,270,224
+164,Thor Love and Thunder (2009),Documentary,51.96,9.2,79,518
+165,Doctor Strange Multiverse of Madness (1990),Sci-Fi,81.27,5.5,289,2682
+166,Ant-Man Quantumania (2007),Drama,46.21,6.2,153,236
+167,Guardians of the Galaxy 3 (2004),Documentary|Animation|Thriller,48.25,9.1,277,116
+168,The Marvels (2018),Western|Drama,44.46,5.9,279,226
+169,Crouching Tiger Hidden Dragon (2012),Sci-Fi|Action|Thriller,74.72,9.0,57,2278
+170,Hero (1980),Horror|Animation,59.28,9.4,186,182
+171,House of Flying Daggers (2006),Action,94.94,7.6,93,1342
+172,Raise the Red Lantern (1992),Fantasy|Horror,32.58,8.5,276,210
+173,In the Mood for Love (2020),Fantasy|Crime|Documentary,19.05,8.1,158,1416
+174,Chungking Express (1982),Adventure|Mystery|Crime,45.39,7.8,275,2144
+175,Oldboy (2018),Sci-Fi|Drama,65.5,5.7,181,894
+176,Train to Busan (1985),Horror,87.47,4.3,77,1882
+177,The Wailing (1987),Horror,41.16,5.9,151,1110
+178,A Tale of Two Sisters (2006),Romance|Animation,68.84,7.7,238,2463
+179,Memories of Murder (1988),Comedy|Western|Horror,41.52,4.6,289,2027
+180,Pan Labyrinth (2016),Fantasy|Documentary|Drama,65.55,4.1,231,394
+181,City of God (2012),Animation|Action|Documentary,89.63,4.8,18,2744
+182,Amelie (2021),Fantasy,30.82,7.9,73,844
+183,The Intouchables (2023),Fantasy,46.38,9.4,189,1525
+184,Blue is the Warmest Color (2003),Animation|Comedy,99.39,9.4,17,604
+185,Portrait of a Lady on Fire (1994),Action,88.17,6.7,19,582
+186,Marriage Story (2011),Horror|Documentary,60.82,8.8,219,2043
+187,The Irishman (2011),Mystery|Adventure,56.5,8.1,326,1940
+188,Once Upon a Time in America (2003),Crime|Thriller,35.61,6.8,120,133
+189,Goodfellas Part 2 (2020),Documentary|Fantasy|Action,56.55,7.2,101,2697
+190,Heat (1991),Action,86.34,4.8,34,2269
+191,Collateral (2018),Sci-Fi|Horror|Western,71.67,9.2,84,976
+192,Michael Mann Film (1981),Sci-Fi|Comedy,36.1,5.9,196,1814
+193,Zodiac (1982),Western|Fantasy,28.13,6.5,330,1544
+194,Prisoners (2016),Fantasy|Drama,33.87,7.7,202,2739
+195,Sicario (1996),Action|Drama,25.28,5.8,344,1358
+196,Arrival 2 (1981),Documentary,18.61,5.4,341,39
+197,Enemy (1981),Fantasy|Thriller|Western,47.72,7.5,11,1317
+198,Blade Runner (2007),Crime|Thriller|Mystery,20.2,4.1,347,2738
+199,The Thing (2002),Adventure|Fantasy,25.47,8.0,218,162
+200,John Carpenter Film (2016),Thriller,59.26,6.8,253,1910
+201,Halloween 2 (2011),Sci-Fi|Crime|Drama,24.81,7.3,222,1128
+202,Nightmare on Elm Street (2012),Documentary|Adventure|Crime,15.75,7.5,80,2209
+203,Friday the 13th (1980),Animation|Sci-Fi,38.56,6.9,7,1659
+204,Hellraiser (1998),Western,29.83,7.2,272,1964
+205,IT (1981),Documentary|Mystery|Romance,56.38,7.8,227,1058
+206,IT Chapter 2 (2023),Documentary,19.21,8.1,16,2290
+207,Doctor Sleep (2005),Adventure|Thriller,77.66,8.0,12,967
+208,Bird Box (2011),Crime|Action|Western,91.56,8.8,291,890
+209,Midsommar (1985),Animation,76.91,5.0,241,2161
+210,The Witch (2011),Adventure|Drama|Thriller,57.95,6.2,21,2366
+211,Us (1983),Mystery,87.46,9.2,178,2071
+212,Nope (1990),Adventure|Drama|Comedy,72.54,6.2,228,2749
+213,Get Out 2 (1996),Western,10.95,4.7,273,1667
+214,Barbarian (2017),Adventure,45.47,6.9,288,1442
+215,Pearl (2003),Horror|Documentary|Fantasy,86.59,4.6,297,1068
+216,X (1984),Romance,41.13,5.1,134,128
+217,Everything Everywhere All at Once (2013),Crime|Fantasy|Sci-Fi,13.17,9.5,283,158
+218,The Banshees of Inisherin (1985),Horror,77.16,7.0,153,827
+219,Tár (2001),Animation|Romance|Adventure,82.18,5.6,66,1891
+220,Women Talking (1990),Mystery|Action,24.45,9.5,137,512
+221,Triangle of Sadness (1995),Crime|Adventure|Animation,58.36,9.3,92,2093
+222,The Fabelmans (2012),Horror,27.28,6.4,317,2267
+223,Babylon (1988),Animation|Mystery|Horror,74.73,5.4,259,443
+224,Elvis 2 (1985),Documentary|Thriller|Sci-Fi,34.44,8.6,103,2363
+225,Amsterdam (1995),Drama|Action,38.46,7.9,55,2225
+226,Bullet Train (2008),Fantasy|Sci-Fi,86.05,7.8,257,2276
+227,The Gray Man (1982),Animation,52.87,8.9,101,1727
+228,Red Notice (1999),Documentary,70.28,7.8,198,2007
+229,Extraction (2015),Adventure|Documentary|Mystery,46.21,5.6,301,1696
+230,Tyler Rake 2 (1998),Crime|Thriller,36.82,7.8,226,267
+231,The Adam Project (2005),Romance,66.29,5.7,237,838
+232,Project Power (1982),Animation,23.94,8.2,26,489
+233,6 Underground (1998),Horror|Crime|Fantasy,43.57,7.4,121,702
+234,Bright (1999),Comedy|Sci-Fi|Drama,28.81,4.4,182,687
+235,The Old Guard (2011),Adventure|Romance|Sci-Fi,72.62,6.8,199,996
+236,Army of the Dead (1986),Action|Fantasy,94.98,5.9,302,357
+237,Zack Snyder Film (2020),Drama|Comedy,99.6,5.8,255,872
+238,Rebel Moon (2012),Adventure|Thriller,50.52,7.3,122,1974
+239,Stone Cold (2019),Documentary,32.73,5.8,31,2252
+240,Road House (2018),Action|Drama,49.85,8.3,315,552
+241,Carry On (1997),Action,86.25,4.4,285,1811
+242,Leave the World Behind (2019),Animation|Comedy|Adventure,28.54,7.6,106,323
+243,Nimona (1980),Fantasy,95.69,8.5,224,2642
+244,Wendell and Wild (1990),Thriller|Mystery,40.77,7.7,273,2229
+245,The Sea Beast (2007),Horror|Crime,98.72,6.7,232,2547
+246,My Father Dragon (2004),Animation|Comedy|Crime,85.47,9.2,256,83
+247,Pinocchio (2002),Drama,82.77,5.6,24,2351
+248,Guillermo del Toro Film (2010),Horror|Mystery|Comedy,38.61,4.1,109,262
+249,Puss in Boots Last Wish (2009),Adventure|Comedy|Romance,10.79,6.4,191,784
+250,The Bad Guys (2021),Fantasy|Thriller|Documentary,44.39,4.2,347,1224
+251,Luck (2014),Fantasy|Mystery|Documentary,37.16,9.2,25,914
+252,Spellbound (1986),Western|Sci-Fi|Drama,13.37,5.2,187,2740
+253,Leo (1995),Sci-Fi|Western,55.48,8.3,288,944
+254,Chicken Run Dawn of Nugget (2005),Romance|Sci-Fi,46.27,8.3,116,2731
+255,Wallace and Gromit Vengeance (1981),Sci-Fi|Mystery,67.11,5.2,338,1319
+256,Spirit Untamed (1980),Romance|Drama|Horror,65.91,7.4,37,1536
+257,Luca (1991),Horror,20.87,4.3,282,689
+258,Turning Red (1984),Adventure|Thriller|Animation,97.93,6.7,137,2444
+259,Encanto (2016),Adventure,26.82,4.1,227,1773
+260,Raya and the Last Dragon (2011),Documentary,50.07,9.1,320,839
+261,Strange World (1988),Documentary|Comedy,53.93,9.4,328,878
+262,Wish (2020),Adventure,83.18,5.2,182,49
+263,Elemental (2014),Horror,18.93,5.1,86,293
+264,Onward (1998),Action|Animation,48.58,8.1,53,1652
+265,Lightyear (1995),Horror,66.57,5.4,348,536
+266,Jungle Cruise (1982),Romance|Documentary,29.36,8.9,235,311
+267,Cruella (1999),Romance|Fantasy|Sci-Fi,66.47,7.2,267,537
+268,Free Guy (2003),Horror|Action|Mystery,93.13,5.9,287,1927
+269,The Suicide Squad (2012),Animation|Horror|Western,99.78,8.6,100,2687
+270,Black Adam (2003),Drama,12.92,6.7,87,234
+271,Flash (1990),Romance,31.2,9.0,15,1233
+272,Blue Beetle (1987),Adventure,37.93,9.1,101,2653
+273,Aquaman 2 (2015),Fantasy|Documentary,45.92,4.9,165,2142
+274,Shazam Fury of Gods (2017),Sci-Fi|Animation,31.8,4.0,29,2375
+275,Ant-Man and the Wasp (2019),Mystery,28.31,9.4,114,2273
+276,Captain Marvel (1999),Action|Horror|Romance,95.91,9.0,107,967
+277,Avengers Infinity War (2014),Documentary,92.67,4.3,130,890
+278,Avengers Endgame (2004),Documentary|Crime|Action,14.23,8.6,84,2059
+279,Avengers Age of Ultron (2014),Sci-Fi|Animation|Adventure,40.49,6.5,271,35
+280,Captain America Civil War (2004),Action,46.46,5.4,244,447
+281,Captain America Winter Soldier (2008),Fantasy|Horror|Adventure,31.51,8.8,214,1764
+282,Thor Ragnarok (1997),Thriller|Action,66.6,5.1,306,2489
+283,Thor Dark World (1997),Western|Comedy,67.63,9.2,166,2701
+284,Iron Man 2 (1981),Adventure,86.55,5.1,279,1559
+285,Iron Man 3 (2014),Comedy|Animation|Horror,76.68,7.4,59,595
+286,The Incredible Hulk (1995),Fantasy|Adventure,58.83,5.2,90,2026
+287,Guardians of the Galaxy 2 (2020),Crime|Documentary|Western,68.82,7.0,331,2277
+288,Black Panther Wakanda Forever (2015),Horror|Documentary|Sci-Fi,34.66,7.8,194,344
+289,Hawkeye Series (2012),Adventure,63.38,5.0,123,1104
+290,Moon Knight Series (1983),Western|Mystery,54.03,6.9,136,1420
+291,Ms Marvel Series (2012),Mystery|Crime|Horror,22.0,6.6,139,1314
+292,She Hulk Series (1993),Mystery|Drama|Animation,31.83,4.4,229,1479
+293,Secret Invasion (2000),Sci-Fi|Fantasy,36.25,8.5,274,1152
+294,Loki Series (1999),Horror|Sci-Fi|Romance,93.19,5.8,50,1922
+295,WandaVision (1987),Drama,30.73,7.2,118,1383
+296,Falcon and Winter Soldier (1986),Fantasy,36.03,6.8,202,2575
+297,What If Series (1982),Thriller|Adventure,43.24,6.8,191,2123
+298,Echo Series (1996),Fantasy|Comedy|Horror,69.74,4.6,323,1570
+299,Daredevil Born Again (2012),Crime|Mystery|Fantasy,20.64,6.3,181,1895
+300,Agatha All Along (1991),Sci-Fi|Western,95.86,6.5,78,2244
+301,Ironheart Series (2001),Documentary,87.9,8.0,75,1867
+302,Oppenheimer (2001),Drama|Horror,61.95,8.6,295,29
+303,Barbie (2009),Crime|Adventure|Drama,70.66,7.0,281,706
+304,Mission Impossible Dead Reckoning (2017),Animation|Documentary,11.5,4.5,21,1021
+305,Indiana Jones Dial of Destiny (2017),Thriller|Horror|Comedy,40.51,5.3,171,2064
+306,Fast X (1987),Crime|Sci-Fi|Western,81.61,4.9,15,1447
+307,Transformers Rise of Beasts (2006),Mystery,16.97,4.7,211,1660
+308,Ant Man Quantumania (2006),Sci-Fi|Drama|Western,35.41,6.0,48,967
+309,Scream VI (2013),Sci-Fi|Action,62.68,5.3,86,2277
+310,Evil Dead Rise (2000),Comedy|Western|Sci-Fi,33.08,5.2,149,2763
+311,Renfield (2009),Documentary,94.06,4.3,188,573
+312,The Nun II (2012),Thriller|Animation,21.8,4.1,306,1607
+313,Insidious Red Door (2007),Adventure,81.77,4.6,151,615
+314,Haunted Mansion (2012),Fantasy|Sci-Fi,55.72,4.9,141,326
+315,Talk to Me (1984),Mystery,77.53,6.4,69,359
+316,M3GAN (1998),Crime|Sci-Fi,37.96,6.8,260,1811
+317,Skinamarink (1983),Adventure|Action,56.3,4.8,334,2372
+318,The Black Phone (2014),Romance,87.12,6.3,9,1722
+319,Smile (1996),Animation,52.02,5.9,121,1350
+320,Terrifier 2 (2023),Adventure|Comedy|Thriller,42.37,5.0,101,165
+321,Halloween Ends (2007),Fantasy|Animation|Adventure,58.25,4.0,149,1597
+322,Prey for the Devil (2009),Comedy,74.56,6.6,146,1628
+323,Nanny (2008),Sci-Fi|Drama|Action,49.92,7.8,243,2503
+324,Barbarian 2 (1985),Western|Animation|Romance,94.5,5.2,241,1177
+325,Bodies Bodies Bodies (2014),Action|Adventure,36.55,4.7,337,1151
+326,Pearl Harbor (2020),Documentary|Crime|Animation,52.79,8.9,43,193
+327,Titanic 2 (2016),Drama,78.12,5.5,95,2675
+328,Deep Impact (2003),Comedy,72.02,5.2,226,2578
+329,Armageddon (2008),Horror|Comedy,87.73,8.7,6,92
+330,The Day After Tomorrow (2010),Thriller|Drama,99.71,8.5,214,139
+331,2012 (2014),Sci-Fi,48.42,6.5,206,481
+332,San Andreas (2012),Animation|Fantasy,20.0,6.7,67,2497
+333,Geostorm (2000),Western,12.74,5.2,100,1357
+334,Moonfall (2011),Comedy|Action,75.42,4.4,12,340
+335,Don Look Up (2002),Adventure|Western,88.66,7.2,237,1076
+336,Greenland (2012),Mystery|Comedy|Horror,29.86,4.5,322,2514
+337,The Tomorrow War (1982),Adventure|Fantasy|Drama,24.26,6.5,258,2766
+338,A Quiet Place 2 (1997),Crime|Western,15.6,9.2,337,799
+339,Godzilla (2004),Sci-Fi|Horror|Thriller,84.04,9.2,135,475
+340,Kong Skull Island (2021),Horror|Mystery|Action,38.02,5.3,222,2449
+341,Godzilla King of Monsters (2010),Crime,46.15,7.4,156,1463
+342,Godzilla vs Kong (1982),Horror|Documentary,55.25,6.6,142,605
+343,Monarch Legacy of Monsters (2019),Drama|Thriller,85.55,8.8,158,821
+344,Skull Island Series (2003),Drama|Mystery|Animation,68.57,5.5,326,2705
+345,Pacific Rim (2011),Comedy|Adventure,65.36,4.0,344,598
+346,Pacific Rim Uprising (2001),Documentary,25.81,4.9,262,1533
+347,Rampage (2002),Crime,56.19,5.9,283,514
+348,Skyscraper (1981),Thriller|Action|Comedy,74.38,5.7,338,1527
+349,Midway (2006),Romance,97.59,8.4,344,1878
+350,Uncharted (2021),Adventure|Sci-Fi,28.13,7.7,229,1700
+351,Ambulance (1981),Animation|Comedy|Thriller,10.86,5.6,280,1030
+352,The Unbearable Weight of Massive Talent (2005),Documentary,16.78,6.5,290,500
+353,The Northman (1996),Thriller,43.83,4.5,168,1685
+354,The Power of the Dog (2019),Drama,83.85,8.9,47,717
+355,Dune Part Two (2012),Adventure|Action|Drama,10.64,9.1,203,1142
+356,Poor Things (1988),Mystery|Comedy,51.11,9.4,214,1509
+357,Past Lives (2022),Mystery|Fantasy|Animation,39.63,8.8,246,2649
+358,Saltburn (2018),Romance|Animation,14.72,5.0,24,666
+359,All of Us Strangers (2008),Romance,50.52,4.3,321,2516
+360,May December (2021),Animation,32.93,7.2,274,2209
+361,Priscilla (2005),Mystery|Horror,41.67,9.0,44,2318
+362,Ferrari (2014),Thriller|Adventure|Western,73.51,5.0,332,1080
+363,Napoleon (2004),Crime,56.94,4.0,313,228
+364,Killers of the Flower Moon (2003),Comedy|Animation|Mystery,21.22,8.4,156,149
+365,Maestro (1992),Drama|Comedy|Western,96.53,4.4,199,1070
+366,Rustin (1986),Western|Thriller|Horror,67.23,6.3,162,1168
+367,Nyad (2015),Drama|Animation|Romance,78.93,7.7,234,632
+368,American Fiction (1999),Drama|Horror|Documentary,17.13,5.3,163,1364
+369,Origin (1980),Mystery|Adventure,14.24,4.5,116,413
+370,Radical (1987),Drama|Crime|Action,11.75,8.2,93,1756
+371,The Holdovers (1995),Thriller|Documentary,26.99,7.5,42,520
+372,Bottoms (1993),Romance|Western|Fantasy,47.3,9.4,284,1368
+373,Polite Society (1991),Animation|Adventure,94.22,5.9,210,2435
+374,Theater Camp (2002),Thriller,51.14,4.3,206,2323
+375,Passages (1994),Western,36.12,8.0,220,2401
+376,Are You There God Its Me Margaret (2007),Comedy,60.57,6.9,280,1103
+377,Showing Up (2013),Thriller|Animation,20.07,5.2,136,598
+378,Beau is Afraid (1981),Drama|Comedy,64.86,8.3,106,1660
+379,Reality (2011),Drama,61.16,5.1,118,1686
+380,Sanctuary (2002),Horror,81.28,5.4,237,2606
+381,Infinity Pool (2001),Western|Drama|Action,98.8,4.5,309,2161
+382,Rotting in the Sun (2004),Fantasy|Adventure,32.58,6.2,100,2189
+383,Movie_382 (2001),Western|Mystery,55.87,6.3,261,1925
+384,Movie_383 (2001),Horror|Mystery,91.8,6.8,305,730
+385,Movie_384 (2021),Documentary,80.67,7.9,286,589
+386,Movie_385 (1985),Comedy|Animation,53.87,9.0,328,2459
+387,Movie_386 (1994),Action,95.08,4.8,103,377
+388,Movie_387 (2022),Drama|Western|Mystery,15.15,4.3,63,1408
+389,Movie_388 (2016),Western|Sci-Fi,93.79,4.1,175,1870
+390,Movie_389 (2012),Romance,14.55,4.8,282,751
+391,Movie_390 (1987),Documentary|Crime|Adventure,59.26,7.6,293,627
+392,Movie_391 (2023),Animation|Thriller|Fantasy,90.14,8.0,226,1630
+393,Movie_392 (2023),Western|Sci-Fi,33.64,8.3,7,995
+394,Movie_393 (1984),Western|Action|Romance,52.5,5.3,127,1584
+395,Movie_394 (2018),Animation|Horror|Western,39.19,5.7,92,703
+396,Movie_395 (1983),Action|Adventure|Fantasy,95.69,6.7,190,2510
+397,Movie_396 (1985),Fantasy|Adventure|Action,84.13,4.3,53,2060
+398,Movie_397 (2011),Fantasy|Action|Romance,73.81,7.4,242,1180
+399,Movie_398 (2009),Romance|Fantasy|Adventure,62.89,9.4,132,477
+400,Movie_399 (2014),Drama|Fantasy|Sci-Fi,83.85,6.0,112,401
+401,Movie_400 (2019),Documentary,45.3,8.1,7,2225
+402,Movie_401 (1995),Documentary|Fantasy|Drama,50.28,6.8,230,57
+403,Movie_402 (1992),Horror,75.7,4.7,156,1876
+404,Movie_403 (2021),Crime,42.2,7.2,197,448
+405,Movie_404 (2009),Fantasy|Romance|Crime,15.75,5.6,323,203
+406,Movie_405 (1998),Comedy|Romance,16.69,4.2,223,1657
+407,Movie_406 (1996),Animation,20.38,7.5,250,738
+408,Movie_407 (1998),Crime|Documentary,88.27,8.7,83,202
+409,Movie_408 (2007),Action|Animation,52.5,5.9,240,1354
+410,Movie_409 (2005),Animation|Adventure,74.16,6.1,323,2411
+411,Movie_410 (2016),Fantasy,45.36,8.9,263,892
+412,Movie_411 (2005),Animation|Fantasy|Adventure,33.28,8.5,189,2502
+413,Movie_412 (2002),Adventure|Western,41.25,7.9,290,2404
+414,Movie_413 (1988),Adventure|Horror|Romance,81.48,5.4,58,216
+415,Movie_414 (1991),Sci-Fi|Mystery,66.27,9.0,9,2603
+416,Movie_415 (1980),Thriller|Crime|Adventure,94.39,4.8,304,23
+417,Movie_416 (1980),Sci-Fi|Mystery|Horror,71.17,7.4,115,2203
+418,Movie_417 (2013),Fantasy|Action|Crime,61.32,4.2,210,1210
+419,Movie_418 (2011),Action|Romance|Adventure,64.92,7.5,41,2297
+420,Movie_419 (2004),Adventure|Action|Crime,94.81,5.5,304,749
+421,Movie_420 (2019),Drama|Crime,80.94,6.5,173,805
+422,Movie_421 (1980),Horror,12.16,5.9,234,134
+423,Movie_422 (1995),Thriller|Adventure,58.07,5.0,281,321
+424,Movie_423 (2018),Crime|Fantasy,71.95,7.4,78,2438
+425,Movie_424 (1984),Western,77.38,8.9,108,434
+426,Movie_425 (2001),Crime|Horror|Mystery,29.18,9.3,281,1046
+427,Movie_426 (2008),Western|Animation,88.05,5.1,39,873
+428,Movie_427 (1982),Animation,96.03,7.9,119,2099
+429,Movie_428 (1991),Fantasy|Horror|Western,31.3,7.7,335,2224
+430,Movie_429 (2005),Mystery|Action,89.44,5.9,336,253
+431,Movie_430 (1995),Fantasy|Thriller|Horror,18.73,4.1,27,966
+432,Movie_431 (2016),Animation|Romance,15.01,7.8,104,739
+433,Movie_432 (2001),Fantasy,21.63,9.2,74,1130
+434,Movie_433 (2008),Animation,15.2,7.5,191,1340
+435,Movie_434 (1993),Horror|Western|Mystery,86.05,6.4,324,302
+436,Movie_435 (2007),Horror,15.31,6.9,147,2596
+437,Movie_436 (1984),Comedy|Mystery|Fantasy,34.45,5.1,255,1978
+438,Movie_437 (2009),Comedy,19.34,8.1,284,2764
+439,Movie_438 (1984),Thriller|Action|Crime,36.59,8.1,213,2316
+440,Movie_439 (1991),Comedy|Romance|Mystery,18.15,4.8,123,551
+441,Movie_440 (1995),Animation,70.12,8.8,206,1479
+442,Movie_441 (2005),Romance|Fantasy,22.0,5.5,240,1316
+443,Movie_442 (2005),Drama|Thriller|Documentary,86.67,9.4,339,1588
+444,Movie_443 (2000),Thriller|Sci-Fi,83.55,6.1,286,1823
+445,Movie_444 (2018),Documentary|Action,11.23,5.0,22,1825
+446,Movie_445 (2015),Adventure|Fantasy|Western,90.62,5.9,259,1165
+447,Movie_446 (2012),Sci-Fi|Mystery,12.6,6.4,105,314
+448,Movie_447 (2009),Sci-Fi|Western|Documentary,31.57,4.4,258,184
+449,Movie_448 (2016),Romance|Thriller,12.92,7.2,204,1688
+450,Movie_449 (2002),Horror|Comedy,40.23,7.3,310,713
+451,Movie_450 (1989),Crime|Action|Documentary,56.25,8.1,262,2176
+452,Movie_451 (1984),Comedy,81.7,4.2,107,1311
+453,Movie_452 (2015),Crime,40.42,7.0,251,2748
+454,Movie_453 (2013),Western|Comedy,73.49,4.3,221,2434
+455,Movie_454 (2010),Western,26.88,7.9,222,271
+456,Movie_455 (1989),Comedy|Crime,77.55,4.3,258,1795
+457,Movie_456 (1998),Sci-Fi|Drama|Comedy,31.24,9.0,201,811
+458,Movie_457 (2011),Animation|Drama,22.92,7.9,258,2463
+459,Movie_458 (1980),Western|Thriller|Fantasy,26.69,6.8,349,198
+460,Movie_459 (1984),Drama|Adventure,26.39,6.4,225,1080
+461,Movie_460 (1983),Horror,56.16,4.7,202,1227
+462,Movie_461 (1995),Documentary|Fantasy|Romance,86.03,5.6,226,1645
+463,Movie_462 (2003),Action,17.16,8.8,236,628
+464,Movie_463 (1995),Adventure,73.63,9.0,183,604
+465,Movie_464 (1981),Mystery|Crime,68.89,4.0,200,1162
+466,Movie_465 (2007),Fantasy|Sci-Fi|Crime,88.53,7.3,246,1446
+467,Movie_466 (2011),Romance|Sci-Fi,31.97,8.0,111,1081
+468,Movie_467 (2006),Thriller|Action,50.51,7.4,6,1586
+469,Movie_468 (1999),Crime|Mystery|Sci-Fi,93.32,4.4,236,2119
+470,Movie_469 (2003),Sci-Fi|Crime|Comedy,69.4,5.2,127,911
+471,Movie_470 (1991),Drama|Mystery|Adventure,44.99,5.4,104,594
+472,Movie_471 (2014),Sci-Fi|Crime,21.83,8.6,237,1396
+473,Movie_472 (2012),Romance|Mystery|Sci-Fi,33.62,6.5,155,600
+474,Movie_473 (2012),Thriller|Animation,62.31,6.7,257,514
+475,Movie_474 (2022),Animation|Thriller|Mystery,74.64,9.1,235,1896
+476,Movie_475 (2016),Animation|Sci-Fi|Horror,21.2,7.5,289,2132
+477,Movie_476 (1991),Mystery|Romance|Documentary,63.96,8.9,40,1067
+478,Movie_477 (1982),Western|Fantasy|Horror,59.53,6.5,288,1958
+479,Movie_478 (1980),Documentary|Crime|Horror,56.26,4.8,197,2654
+480,Movie_479 (2012),Western|Animation|Mystery,72.11,9.1,273,810
+481,Movie_480 (2019),Western,85.37,6.5,264,2181
+482,Movie_481 (1989),Animation|Crime|Romance,39.07,5.0,57,1089
+483,Movie_482 (2022),Action|Adventure,90.01,5.7,298,290
+484,Movie_483 (2023),Romance,24.46,4.3,98,2424
+485,Movie_484 (2008),Sci-Fi,25.57,6.6,137,769
+486,Movie_485 (1992),Mystery|Crime,34.01,8.7,87,2515
+487,Movie_486 (1991),Horror|Adventure,20.76,9.1,242,471
+488,Movie_487 (2010),Sci-Fi|Crime|Horror,30.73,9.1,199,2197
+489,Movie_488 (1981),Horror,19.58,4.7,310,88
+490,Movie_489 (2014),Sci-Fi|Drama,83.96,6.1,84,2444
+491,Movie_490 (2002),Adventure|Documentary|Fantasy,22.51,4.2,242,790
+492,Movie_491 (1996),Horror|Sci-Fi,77.26,8.7,281,1665
+493,Movie_492 (2005),Crime|Sci-Fi|Comedy,14.31,6.0,323,1310
+494,Movie_493 (1987),Crime,95.37,7.5,252,865
+495,Movie_494 (2008),Crime,74.0,7.9,190,1294
+496,Movie_495 (2005),Documentary|Fantasy,10.61,6.4,152,24
+497,Movie_496 (1989),Adventure,78.75,5.7,302,1887
+498,Movie_497 (2005),Drama|Mystery,56.27,9.3,278,311
+499,Movie_498 (2013),Western|Animation,80.14,9.3,139,1485
+500,Movie_499 (2020),Romance|Documentary,57.02,5.6,176,1232
